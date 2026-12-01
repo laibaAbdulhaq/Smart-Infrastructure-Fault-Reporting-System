@@ -12,9 +12,9 @@
 
 | Detail | Information |
 |---|---|
-| **University** | Ziauddin University |
+| **University** | Ziauddin University Faculty of Engineering, Science, Technology and Management |
 | **Department** | Software Engineering |
-| **Course** | Project Management |
+| **Course** | Software Architecture & Design (SAD) |
 | **Project Title** | Smart Infrastructure Fault Reporting System |
 | **Project Type** | University Academic Project |
 | **Project Planning Tool** | OpenPlan |
